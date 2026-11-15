@@ -1,0 +1,13 @@
+# Example data, made up. To use it, rename it to CODEOWNERS and replace the @paperbark teams with your own.
+# For teams that approve in pull requests: each department reviews the entries it owns.
+# Entry files carry their department's tag: <ID>-<tag>-<short-title>.md (see AGENTS.md, "Who approves what").
+# Later lines win, so the department lines come last.
+
+*                               @paperbark/product
+/brain/code-notes/              @paperbark/engineering
+/brain/**/*-product-*.md        @paperbark/product
+/brain/**/*-eng-*.md            @paperbark/engineering
+/brain/**/*-design-*.md         @paperbark/design
+/brain/**/*-sales-*.md          @paperbark/sales
+/brain/**/*-support-*.md        @paperbark/support
+/brain/**/*-billing-*.md        @paperbark/billing-ops
