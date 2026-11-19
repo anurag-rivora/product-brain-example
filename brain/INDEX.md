@@ -17,9 +17,11 @@ One row per approved, replaced or stopped entry. The AI reads this file first, f
 | D-0045 | Partial refunds for wholesale orders refund whole lines only, never a typed amount | decision | product | payments, refunds, wholesale | approved | 2027-05-10 |
 | K-0007 | The old pricing module is still in the repo, and nothing calls it | code-note | eng | billing, pricing | approved | 2027-04-05 |
 | K-0012 | Refund approvals are enforced in the payments service. The web app only displays them | code-note | eng | payments, refunds | approved | 2027-03-28 |
+| K-0013 | The old refund module is still in the repo, nothing calls it, and it predates approvals | code-note | eng | payments, refunds | approved | 2027-05-20 |
 | R-0019 | GST shows on every invoice line | rule (must) | billing | billing, invoicing, AU | approved | 2026-12-15 |
 | R-0022 | Support can raise a refund but never approve one | rule (must) | support | payments, refunds | approved | 2027-05-20 |
+| R-0023 | Wholesale refunds need a second approver | rule (must) | billing | payments, refunds, wholesale | approved | 2027-05-20 |
 
 Status values: `proposed`, `approved`, `replaced`, `stopped`.
 
-**Next free IDs:** D-0046, R-0023, C-0015, K-0013, Q-0005. This example keeps only some of Paperbark's entries, so the IDs have gaps.
+**Next free IDs:** D-0046, R-0024, C-0015, K-0014, Q-0005. This example keeps only some of Paperbark's entries, so the IDs have gaps.

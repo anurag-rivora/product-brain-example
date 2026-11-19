@@ -2,7 +2,7 @@
 id: K-0013
 type: code-note
 title: The old refund module is still in the repo, nothing calls it, and it predates approvals
-status: proposed          # proposed | approved | replaced | stopped
+status: approved          # proposed | approved | replaced | stopped
 proposed_on: 2026-11-19
 department: eng
 scope: {product: payments, area: refunds}
@@ -10,8 +10,8 @@ approver: "Tomás Reyes"   # from the owners list in AGENTS.md
 decided_by: "Engineering lead"
 decided_where: "Testing notes, 19 Nov 2026"
 supersedes: 
-confirmed_by: 
-confirmed_on: 
+confirmed_by: "Engineering lead"
+confirmed_on: 2026-11-20
 source: Testing notes, 19 Nov 2026 (not kept in this example)
 review_by: 2027-05-20
 ---
