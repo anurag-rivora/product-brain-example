@@ -38,13 +38,13 @@ A wholesaler refunds the affected lines from the invoice page, with GST shown pe
 
 | Step | File | Status | Approved by | Date |
 |---|---|---|---|---|
-| 1. Executive summary (first pass) | 01-executive-summary.md | not started | | |
-| 2. Feature intent | 02-feature-intent.md | not started | | |
-| 3. Impact on the current product | 03-impact-on-current-product.md | not started | | |
-| 4. Frontend and UX | 04-frontend-and-ux.md | not started | | |
-| 5. Backend and platform | 05-backend-and-platform.md | not started | | |
-| 6. System impact | 06-system-impact.md | not started | | |
-| 7. Data | 07-data.md | not started | | |
-| 8. Implementation plan | 08-implementation-plan.md | not started | | |
-| 9. Delivery backlog | 09-delivery-backlog.md | not started | | |
-| 1. Executive summary (final pass) | 01-executive-summary.md | not started | | |
+| 1. Executive summary (first pass) | 01-executive-summary.md | approved | Aisha Rahman (PM) | 2026-11-20 |
+| 2. Feature intent | 02-feature-intent.md | approved | Aisha Rahman (PM) | 2026-11-20 |
+| 3. Impact on the current product | 03-impact-on-current-product.md | approved | Aisha Rahman (PM) | 2026-11-23 |
+| 4. Frontend and UX | 04-frontend-and-ux.md | approved | Hana Kim (Design lead) | 2026-11-23 |
+| 5. Backend and platform | 05-backend-and-platform.md | approved | Tomás Reyes (Engineering lead) | 2026-11-24 |
+| 6. System impact | 06-system-impact.md | approved | Tomás Reyes (Engineering lead) | 2026-11-24 |
+| 7. Data | 07-data.md | approved | Tomás Reyes (Engineering lead) | 2026-11-25 |
+| 8. Implementation plan | 08-implementation-plan.md | approved | Tomás Reyes (Engineering lead) | 2026-11-25 |
+| 9. Delivery backlog | 09-delivery-backlog.md | approved | Aisha Rahman (PM) | 2026-11-26 |
+| 1. Executive summary (final pass) | 01-executive-summary.md | approved | Aisha Rahman (PM) | 2026-11-26 |
