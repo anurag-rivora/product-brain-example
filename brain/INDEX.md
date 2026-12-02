@@ -16,6 +16,7 @@ One row per approved, replaced or stopped entry. The AI reads this file first, f
 | D-0042 | Legacy-plan customers keep paper invoices until June 2027 | decision | billing | billing, invoicing, legacy-plan | approved | 2027-02-12 |
 | D-0045 | Partial refunds for wholesale orders refund whole lines only, never a typed amount | decision | product | payments, refunds, wholesale | approved | 2027-05-10 |
 | K-0007 | The old pricing module is still in the repo, and nothing calls it | code-note | eng | billing, pricing | approved | 2027-04-05 |
+| K-0009 | Refund totals are rounded in the invoice service, not the web app | code-note | eng | payments, refunds | approved | 2027-03-01 |
 | K-0012 | Refund approvals are enforced in the payments service. The web app only displays them | code-note | eng | payments, refunds | approved | 2027-03-28 |
 | K-0013 | The old refund module is still in the repo, nothing calls it, and it predates approvals | code-note | eng | payments, refunds | approved | 2027-05-20 |
 | R-0019 | GST shows on every invoice line | rule (must) | billing | billing, invoicing, AU | approved | 2026-12-15 |
@@ -24,4 +25,4 @@ One row per approved, replaced or stopped entry. The AI reads this file first, f
 
 Status values: `proposed`, `approved`, `replaced`, `stopped`.
 
-**Next free IDs:** D-0046, R-0024, C-0015, K-0014, Q-0005. This example keeps only some of Paperbark's entries, so the IDs have gaps.
+**Next free IDs:** D-0046, R-0031, C-0015, K-0014, Q-0005. This example keeps only some of Paperbark's entries, so the IDs have gaps. Rules R-0024 to R-0030 were added in other areas and aren't kept here.
