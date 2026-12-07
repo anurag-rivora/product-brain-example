@@ -29,6 +29,6 @@ Refund several invoices for one trade customer in one action. Each refund still 
 |---|---|---|
 | Discovery | sources/2026-11-30-bulk-refunds-discovery.md | Transcript kept |
 | PRD | prd.md | Approved 4 Dec 2026 by Aisha Rahman (PM) |
-| Tech spec | tech-spec.md | Not started |
+| Tech spec | tech-spec.md | Being written since 7 Dec 2026 |
 | Plan | | Not started |
 | Agent start (handoff) | | Not started |

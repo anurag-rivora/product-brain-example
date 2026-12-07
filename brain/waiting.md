@@ -1,8 +1,8 @@
 # What's waiting on whom
 
-Rebuilt by `python scripts/brain_health.py --waiting` on 2026-12-04, after each approval and in the weekly health check. Don't edit it by hand. Your session start shows you your own section.
+Rebuilt by `python scripts/brain_health.py --waiting` on 2026-12-07, after each approval and in the weekly health check. Don't edit it by hand. Your session start shows you your own section.
 
 ## Jo Nguyen
 
 Open questions to answer:
-- Q-0004 Can a customer cancel a partial refund after it is raised but before it is approved? Open 18 days.
+- Q-0004 Can a customer cancel a partial refund after it is raised but before it is approved? Open 21 days.
