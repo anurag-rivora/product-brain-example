@@ -3,7 +3,8 @@ id: R-0023
 type: rule
 title: Wholesale refunds need a second approver
 severity: must            # must | should | advisory
-status: approved          # proposed | approved | replaced | stopped
+status: replaced          # proposed | approved | replaced | stopped
+replaced_by: R-0031
 proposed_on: 2026-11-19
 department: billing
 scope: {product: payments, area: refunds, client: wholesale}
@@ -24,5 +25,7 @@ review_by: 2027-05-20
 **Applies to.** Every refund path for wholesale orders: the web app, the support tool and any bulk refund.
 
 **Source line.** "Yes, but wholesale refunds need a second approver. They always have." (sources/2026-11-03-billing-dev-thread.md)
+
+**Status.** Replaced by R-0031 on 9 Dec 2026. Kept so the history stays readable. Do not plan from it.
 
 *Example data, made up. Paperbark and everyone in it are invented for the session series "Build your own product brain".*

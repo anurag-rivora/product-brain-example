@@ -21,8 +21,9 @@ One row per approved, replaced or stopped entry. The AI reads this file first, f
 | K-0013 | The old refund module is still in the repo, nothing calls it, and it predates approvals | code-note | eng | payments, refunds | approved | 2027-05-20 |
 | R-0019 | GST shows on every invoice line | rule (must) | billing | billing, invoicing, AU | approved | 2026-12-15 |
 | R-0022 | Support can raise a refund but never approve one | rule (must) | support | payments, refunds | approved | 2027-05-20 |
-| R-0023 | Wholesale refunds need a second approver | rule (must) | billing | payments, refunds, wholesale | approved | 2027-05-20 |
+| R-0023 | Wholesale refunds need a second approver | rule (must) | billing | payments, refunds, wholesale | replaced | |
+| R-0031 | Wholesale refunds above A$2,000 (excluding GST) need a second approver | rule (must) | billing | payments, refunds, wholesale | approved | 2027-06-09 |
 
 Status values: `proposed`, `approved`, `replaced`, `stopped`.
 
-**Next free IDs:** D-0046, R-0031, C-0015, K-0014, Q-0005. This example keeps only some of Paperbark's entries, so the IDs have gaps. Rules R-0024 to R-0030 were added in other areas and aren't kept here.
+**Next free IDs:** D-0046, R-0032, C-0015, K-0014, Q-0005. This example keeps only some of Paperbark's entries, so the IDs have gaps. Rules R-0024 to R-0030 were added in other areas and aren't kept here.
