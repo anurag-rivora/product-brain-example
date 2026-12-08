@@ -1,0 +1,7 @@
+Citation check, 2026-12-09
+R-0023 (replaced by R-0031) is still cited in:
+  features/bulk-refunds/prd.md                             owner: Aisha Rahman
+  features/partial-refunds/05-backend-and-platform.md      owner: Aisha Rahman
+  features/partial-refunds/08-implementation-plan.md       owner: Aisha Rahman
+  features/partial-refunds/handoff.md                      owner: Aisha Rahman
+Each file goes on its owner's list in brain/waiting.md. Nothing rewrites itself: the owner approves each change.
