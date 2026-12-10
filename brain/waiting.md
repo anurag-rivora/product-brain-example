@@ -2,11 +2,6 @@
 
 Rebuilt by `python scripts/brain_health.py --waiting` on 2026-12-10, after each approval and in the weekly health check. Don't edit it by hand. Your session start shows you your own section.
 
-## Aisha Rahman
-
-Files to update (they cite a replaced or stopped entry):
-- `features/bulk-refunds/prd.md` cites R-0023 (replaced by R-0031)
-
 ## Jo Nguyen
 
 Open questions to answer:

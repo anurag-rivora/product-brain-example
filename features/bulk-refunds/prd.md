@@ -1,6 +1,6 @@
 # PRD: bulk refunds for wholesale orders
 
-> Example data, made up. Approved 4 Dec 2026 by Aisha Rahman (PM).
+> Example data, made up. Approved 4 Dec 2026 by Aisha Rahman (PM). Requirement 2 updated 10 Dec 2026: the AI drafted the change after R-0031 was approved, and Aisha approved it.
 
 ## Problem
 
@@ -17,7 +17,7 @@ Refund several invoices for one trade customer in one action. Each refund still 
 ## Requirements
 
 1. Choose one trade customer, then the invoices and the whole lines to refund on each (D-0045).
-2. Approvals: every wholesale refund in the batch goes to a second approver before it is paid (R-0023).
+2. Approvals: each refund in the batch above A$2,000, excluding GST, goes to a second approver before it is paid. At or under A$2,000, one approver is enough (R-0031).
 3. GST shows for each refunded line (R-0019).
 4. Support can raise a bulk refund but never approve one (R-0022).
 5. An invoice closed more than 90 days ago gets a credit note instead (C-0011).
