@@ -26,4 +26,4 @@ One row per approved, replaced or stopped entry. The AI reads this file first, f
 
 Status values: `proposed`, `approved`, `replaced`, `stopped`.
 
-**Next free IDs:** D-0046, R-0032, C-0015, K-0014, Q-0005. This example keeps only some of Paperbark's entries, so the IDs have gaps. Rules R-0024 to R-0030 were added in other areas and aren't kept here.
+**Next free IDs:** D-0046, R-0033, C-0015, K-0014, Q-0006. This example keeps only some of Paperbark's entries, so the IDs have gaps. Rules R-0024 to R-0030 were added in other areas and aren't kept here.
